@@ -1,0 +1,50 @@
+/* Estilo geral da página */
+body {
+    background-color: #ddcce9;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Títulos */
+h1, h2, h4 {
+    color: #2b0152;
+}
+
+/* Área dos cadastros */
+#cadastros {
+    margin-bottom: 20px;
+}
+
+/* Campos de texto */
+input {
+    border-radius: 6px;
+    padding: 5px;
+    margin-bottom: 8px;
+}
+
+/* Botões */
+button {
+    background-color: #5c00be;
+    color: #f6ecff;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* Lista de despesas */
+li {
+    background-color: #e6f7f7;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+/* Resumo fixo */
+#resumo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #f0e6f7;
+    padding: 10px;
+    border-radius: 6px;
+}
